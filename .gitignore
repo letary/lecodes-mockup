@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node / Bun (this repo has no deps, but just in case)
+node_modules/
+bun.lockb
+npm-debug.log*

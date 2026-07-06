@@ -1,0 +1,6 @@
+{
+  "name": "lecodes-mockup",
+  "version": "1.0.0",
+  "description": "Conventions and workflow for building app mockups on LeCodes Design with Claude Code.",
+  "author": { "name": "LeCodes" }
+}

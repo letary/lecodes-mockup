@@ -1,0 +1,11 @@
+{
+  "name": "lecodes-mockup",
+  "owner": { "name": "LeCodes" },
+  "plugins": [
+    {
+      "name": "lecodes-mockup",
+      "source": "./plugins/lecodes-mockup",
+      "description": "Build mobile app mockups on LeCodes Design with Claude Code — screens, flow, concept."
+    }
+  ]
+}
