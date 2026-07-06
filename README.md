@@ -7,6 +7,8 @@ Claude to "mock up an app in lecodes"; the conventions load automatically.
 The mockup is **real, executable screens** on the LeCodes SDK (running on inline mock data), so the
 design isn't throwaway — and you can share it with anyone via a public link.
 
+**Repo:** <https://github.com/letary/lecodes-mockup>
+
 ---
 
 ## 1. One-time setup (each person does this themselves)
@@ -43,11 +45,10 @@ That's the whole toolchain. Nothing else to install.
 
 From inside Claude Code:
 ```
-/plugin marketplace add <your-org>/lecodes-mockup
+/plugin marketplace add letary/lecodes-mockup
 /plugin install lecodes-mockup@lecodes-mockup
 ```
-(Replace `<your-org>/lecodes-mockup` with wherever you host this repo. A local path also works for
-testing: `/plugin marketplace add C:\path\to\lecodes-mockup`.)
+(A local clone also works for testing: `/plugin marketplace add C:\path\to\lecodes-mockup`.)
 
 The methodology skill auto-loads whenever you talk about building a lecodes mockup — there's no
 command to remember.
